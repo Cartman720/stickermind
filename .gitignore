@@ -1,0 +1,36 @@
+dist/
+bin/
+tmp/
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+coverage.*
+cover.*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# Air temp dir (already using tmp/ above)
+tmp/

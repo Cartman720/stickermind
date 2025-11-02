@@ -1,0 +1,17 @@
+[project]
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/api ./cmd/api"
+bin = "./tmp/api"
+full_bin = "APP_ENV=development GIN_MODE=debug ./tmp/api"
+include_ext = ["go", "mod", "sum"]
+exclude_dir = ["docs", "tmp", "vendor", ".git"]
+
+[log]
+time = true
+
+[env]
+APP_ENV = "development"
+GIN_MODE = "debug"
